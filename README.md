@@ -38,7 +38,7 @@ https://taskly-management-app.vercel.app
 - **Board view** — columns per status with drag-and-drop (optimistic UI + rollback on failure)
 - **List view** — tabular task list with pagination
 - Task detail popup for inline editing
-- Search by title or task ID, filter by status
+- Search by title
 
 ### Team Collaboration
 - Invite members to a project via email
